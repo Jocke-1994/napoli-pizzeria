@@ -93,6 +93,74 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   });
 });
 
+// ── Gallery Lightbox ──────────────────────────────────────────
+const lightbox      = document.getElementById('lightbox');
+const lightboxImg   = document.getElementById('lightboxImg');
+const lightboxCap   = document.getElementById('lightboxCaption');
+const lightboxCount = document.getElementById('lightboxCounter');
+const lightboxClose = document.getElementById('lightboxClose');
+const lightboxPrev  = document.getElementById('lightboxPrev');
+const lightboxNext  = document.getElementById('lightboxNext');
+
+const galleryItems  = Array.from(document.querySelectorAll('.gallery-item'));
+let currentIndex    = 0;
+
+function openLightbox(index) {
+  currentIndex = index;
+  updateLightbox();
+  lightbox.hidden = false;
+  document.body.style.overflow = 'hidden';
+  lightboxClose.focus();
+}
+
+function closeLightbox() {
+  lightbox.hidden = true;
+  document.body.style.overflow = '';
+  galleryItems[currentIndex]?.focus();
+}
+
+function updateLightbox() {
+  const item = galleryItems[currentIndex];
+  lightboxImg.src    = item.dataset.src;
+  lightboxImg.alt    = item.querySelector('img').alt;
+  lightboxCap.textContent   = item.dataset.caption;
+  lightboxCount.textContent = `${currentIndex + 1} / ${galleryItems.length}`;
+
+  lightboxImg.style.animation = 'none';
+  requestAnimationFrame(() => {
+    lightboxImg.style.animation = 'lbSlideUp .25s ease';
+  });
+}
+
+function showPrev() {
+  currentIndex = (currentIndex - 1 + galleryItems.length) % galleryItems.length;
+  updateLightbox();
+}
+
+function showNext() {
+  currentIndex = (currentIndex + 1) % galleryItems.length;
+  updateLightbox();
+}
+
+galleryItems.forEach((item, i) => {
+  item.addEventListener('click', () => openLightbox(i));
+});
+
+lightboxClose.addEventListener('click', closeLightbox);
+lightboxPrev.addEventListener('click', showPrev);
+lightboxNext.addEventListener('click', showNext);
+
+lightbox.addEventListener('click', (e) => {
+  if (e.target === lightbox) closeLightbox();
+});
+
+document.addEventListener('keydown', (e) => {
+  if (lightbox.hidden) return;
+  if (e.key === 'Escape')     closeLightbox();
+  if (e.key === 'ArrowLeft')  showPrev();
+  if (e.key === 'ArrowRight') showNext();
+});
+
 // ── Active nav indicator (CSS class) ─────────────────────────
 // Add a subtle underline glow to active link via JS class
 const style = document.createElement('style');
