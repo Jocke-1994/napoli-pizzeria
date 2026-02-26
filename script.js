@@ -96,7 +96,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 // ── Gallery Lightbox ──────────────────────────────────────────
 const lightbox      = document.getElementById('lightbox');
 const lightboxImg   = document.getElementById('lightboxImg');
-const lightboxCap   = document.getElementById('lightboxCaption');
 const lightboxCount = document.getElementById('lightboxCounter');
 const lightboxClose = document.getElementById('lightboxClose');
 const lightboxPrev  = document.getElementById('lightboxPrev');
@@ -123,7 +122,6 @@ function updateLightbox() {
   const item = galleryItems[currentIndex];
   lightboxImg.src    = item.dataset.src;
   lightboxImg.alt    = item.querySelector('img').alt;
-  lightboxCap.textContent   = item.dataset.caption;
   lightboxCount.textContent = `${currentIndex + 1} / ${galleryItems.length}`;
 
   lightboxImg.style.animation = 'none';
