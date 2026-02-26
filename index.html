@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Napoli Pizzeria</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__logo">
+      <span class="logo-icon">🍕</span>
+      <span class="logo-text">Napoli</span>
+    </div>
+    <button class="navbar__burger" id="burgerBtn" aria-label="Öppna meny">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="navbar__links" id="navLinks">
+      <a href="#pizza" class="nav-link">Pizza</a>
+      <a href="#kebab" class="nav-link">Kebab</a>
+      <a href="#barnmeny" class="nav-link">Barnmeny</a>
+      <a href="#sallader" class="nav-link">Sallader</a>
+      <a href="#vegetarisk" class="nav-link">Vegetariskt</a>
+      <a href="#kontakt" class="nav-link nav-link--cta">Kontakt</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__tagline">Välkommen till</p>
+      <h1 class="hero__title">Napoli Pizzeria</h1>
+      <p class="hero__sub">Äkta smaker sedan 1998 — lagad med kärlek och de bästa råvarorna.</p>
+      <div class="hero__actions">
+        <a href="#pizza" class="btn btn--primary">Se menyn</a>
+        <a href="#kontakt" class="btn btn--outline">Boka bord</a>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ===== PIZZA ===== -->
+  <section class="menu-section" id="pizza">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-icon">🍕</span>
+        <h2 class="section-title">Våra Pizzor</h2>
+        <p class="section-sub">Handgjord deg, San Marzano-tomater och färsk mozzarella</p>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <div class="menu-card__badge">Populär</div>
+          <h3>Margherita</h3>
+          <p>Tomatssås, mozzarella, färsk basilika</p>
+          <span class="price">119 kr</span>
+        </div>
+        <div class="menu-card">
+          <h3>Quattro Stagioni</h3>
+          <p>Skinka, champinjoner, kronärtskocka, oliver</p>
+          <span class="price">149 kr</span>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card__badge">Husets</div>
+          <h3>Napoli Special</h3>
+          <p>Kalvfärs, lök, paprika, jalapeño, cheddar</p>
+          <span class="price">159 kr</span>
+        </div>
+        <div class="menu-card">
+          <h3>Prosciutto</h3>
+          <p>Parmasskinka, rucola, parmesanost, oliver</p>
+          <span class="price">155 kr</span>
+        </div>
+        <div class="menu-card">
+          <h3>BBQ Chicken</h3>
+          <p>BBQ-sås, grillad kyckling, rödlök, bacon</p>
+          <span class="price">149 kr</span>
+        </div>
+        <div class="menu-card">
+          <h3>Diavola</h3>
+          <p>Salami piccante, chili, mozzarella, olivolja</p>
+          <span class="price">145 kr</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== KEBAB ===== -->
+  <section class="menu-section menu-section--alt" id="kebab">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-icon">🌯</span>
+        <h2 class="section-title">Kebab</h2>
+        <p class="section-sub">Marinerat kött tillagat på traditionellt vis</p>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <div class="menu-card__badge">Populär</div>
+          <h3>Kebab på Tallrik</h3>
+          <p>Kebabkött, pommes frites, sallad, sås, bröd</p>
+          <span class="price">139 kr</span>
+        </div>
+        <div class="menu-card">
+          <h3>Kebabpizza</h3>
+          <p>Kebabkött, lök, paprika, feferoni, kebabsås</p>
+          <span class="price">145 kr</span>
+        </div>
+        <div class="menu-card">
+          <h3>Kebabwrap</h3>
+          <p>Tunnbröd, kebabkött, sallad, tomat, vitlökssås</p>
+          <span class="price">129 kr</span>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card__badge">Husets</div>
+          <h3>Napoli Kebab Box</h3>
+          <p>Dubbel kebab, pommes, coleslaw, garlic bread</p>
+          <span class="price">169 kr</span>
+        </div>
+        <div class="menu-card">
+          <h3>Lammkebab</h3>
+          <p>Lammkött, fetaost, tzatziki, pitabröd, sallad</p>
+          <span class="price">159 kr</span>
+        </div>
+        <div class="menu-card">
+          <h3>Falafelwrap</h3>
+          <p>Falafel, hummus, rödlök, gurka, tahinisås</p>
+          <span class="price">119 kr</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BARNMENY ===== -->
+  <section class="menu-section" id="barnmeny">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-icon">🧒</span>
+        <h2 class="section-title">Barnmeny</h2>
+        <p class="section-sub">Portioner anpassade för de yngsta gästerna (under 12 år)</p>
+      </div>
+      <div class="menu-grid menu-grid--3">
+        <div class="menu-card menu-card--kids">
+          <div class="kids-emoji">🍕</div>
+          <h3>Lilla Margherita</h3>
+          <p>Mini-pizza med tomatsås och mozzarella</p>
+          <span class="price">79 kr</span>
+          <span class="menu-card__note">Inkl. glas juice</span>
+        </div>
+        <div class="menu-card menu-card--kids">
+          <div class="kids-emoji">🍟</div>
+          <h3>Nuggets &amp; Pommes</h3>
+          <p>5 kycklingnuggets med pommes frites och ketchup</p>
+          <span class="price">89 kr</span>
+          <span class="menu-card__note">Inkl. glas juice</span>
+        </div>
+        <div class="menu-card menu-card--kids">
+          <div class="kids-emoji">🌮</div>
+          <h3>Mini Wrap</h3>
+          <p>Liten wrap med kyckling, ost och sallad</p>
+          <span class="price">75 kr</span>
+          <span class="menu-card__note">Inkl. glas juice</span>
+        </div>
+        <div class="menu-card menu-card--kids">
+          <div class="kids-emoji">🍝</div>
+          <h3>Pasta Bolognese</h3>
+          <p>Pasta med köttfärssås och riven parmesan</p>
+          <span class="price">85 kr</span>
+          <span class="menu-card__note">Inkl. glas juice</span>
+        </div>
+        <div class="menu-card menu-card--kids">
+          <div class="kids-emoji">🍦</div>
+          <h3>Dessert</h3>
+          <p>Vaniljglass med hallonsylt och strössel</p>
+          <span class="price">39 kr</span>
+          <span class="menu-card__note">Tillägg till barnmeny</span>
+        </div>
+        <div class="menu-card menu-card--kids">
+          <div class="kids-emoji">🥤</div>
+          <h3>Barndrink</h3>
+          <p>Blandad fruktsmoothie med jordgubb &amp; banan</p>
+          <span class="price">35 kr</span>
+          <span class="menu-card__note">Extra dryck</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SALLADER ===== -->
+  <section class="menu-section menu-section--alt" id="sallader">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-icon">🥗</span>
+        <h2 class="section-title">Sallader</h2>
+        <p class="section-sub">Färska råvaror, hemgjorda dressingar</p>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <div class="menu-card__badge">Lätt</div>
+          <h3>Caesarsallad</h3>
+          <p>Romansallat, parmesan, krutonger, caesardressing, grillad kyckling</p>
+          <span class="price">129 kr</span>
+        </div>
+        <div class="menu-card">
+          <h3>Griechischer Salat</h3>
+          <p>Tomat, gurka, rödlök, oliver, fetaost, oregano</p>
+          <span class="price">119 kr</span>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card__badge">Populär</div>
+          <h3>Napoli Sallad</h3>
+          <p>Blandade grönsaker, prosciutto, soltorkad tomat, basilika, vinägrettdressing</p>
+          <span class="price">139 kr</span>
+        </div>
+        <div class="menu-card">
+          <h3>Tonicsallad</h3>
+          <p>Tonfisk, ägg, tomat, oliver, kapris, aioli</p>
+          <span class="price">125 kr</span>
+        </div>
+        <div class="menu-card">
+          <h3>Halloumisallad</h3>
+          <p>Grillad halloumi, spenat, vattenmelon, mynta, citronvinägrett</p>
+          <span class="price">135 kr</span>
+        </div>
+        <div class="menu-card">
+          <h3>Kycklingsallad</h3>
+          <p>Grillad kyckling, avokado, majs, paprika, honungssenap</p>
+          <span class="price">135 kr</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VEGETARISK ===== -->
+  <section class="menu-section" id="vegetarisk">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-icon">🌿</span>
+        <h2 class="section-title">Vegetarisk Meny</h2>
+        <p class="section-sub">100% vegetariska rätter — fulla av smak</p>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card menu-card--veg">
+          <div class="menu-card__badge menu-card__badge--green">Vegan</div>
+          <h3>Vegan Delight Pizza</h3>
+          <p>Tomatssås, veganost, paprika, champinjoner, spenat, rödlök</p>
+          <span class="price">149 kr</span>
+        </div>
+        <div class="menu-card menu-card--veg">
+          <h3>Funghi Pizza</h3>
+          <p>Tryffelolja, blandade svampar, mozzarella, timjan, parmesan</p>
+          <span class="price">145 kr</span>
+        </div>
+        <div class="menu-card menu-card--veg">
+          <div class="menu-card__badge menu-card__badge--green">Vegan</div>
+          <h3>Falafel Tallrik</h3>
+          <p>Hemgjord falafel, bulgur, hummus, tabbouleh, pitabröd</p>
+          <span class="price">129 kr</span>
+        </div>
+        <div class="menu-card menu-card--veg">
+          <h3>Halloumi Burger</h3>
+          <p>Grillad halloumi, avokado, tomat, rödlök, briochebröd</p>
+          <span class="price">139 kr</span>
+        </div>
+        <div class="menu-card menu-card--veg">
+          <div class="menu-card__badge menu-card__badge--green">Vegan</div>
+          <h3>Vegansoppa</h3>
+          <p>Linssoppa med kokos, ingefära, koriander, ciabatta</p>
+          <span class="price">109 kr</span>
+        </div>
+        <div class="menu-card menu-card--veg">
+          <h3>Quattro Formaggi</h3>
+          <p>Mozzarella, gorgonzola, parmesan, cheddar, honung</p>
+          <span class="price">155 kr</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== KONTAKT ===== -->
+  <footer class="footer" id="kontakt">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <span class="logo-icon">🍕</span>
+          <span class="logo-text">Napoli</span>
+        </div>
+        <p>Äkta italiensk pizza och medelhavskök i hjärtat av staden. Välkommen!</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook" class="social-btn">f</a>
+          <a href="#" aria-label="Instagram" class="social-btn">in</a>
+          <a href="#" aria-label="TripAdvisor" class="social-btn">ta</a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Öppettider</h4>
+        <ul class="footer__list">
+          <li><span>Måndag–Torsdag</span><span>11:00 – 22:00</span></li>
+          <li><span>Fredag</span><span>11:00 – 23:00</span></li>
+          <li><span>Lördag</span><span>12:00 – 23:00</span></li>
+          <li><span>Söndag</span><span>12:00 – 21:00</span></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Kontakt</h4>
+        <ul class="footer__list footer__list--contact">
+          <li>
+            <span class="contact-icon">📍</span>
+            <span>Storgatan 14<br/>123 45 Stockholm</span>
+          </li>
+          <li>
+            <span class="contact-icon">📞</span>
+            <a href="tel:+4608123456">08-123 456</a>
+          </li>
+          <li>
+            <span class="contact-icon">✉️</span>
+            <a href="mailto:info@napolipizzeria.se">info@napolipizzeria.se</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2025 Napoli Pizzeria. Alla rättigheter förbehållna.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
