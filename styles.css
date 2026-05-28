@@ -765,3 +765,90 @@ a  { text-decoration: none; color: inherit; }
 @media (min-width: 1400px) {
   .menu-grid { grid-template-columns: repeat(3, 1fr); }
 }
+
+/* ============================================================
+   DEMO RIBBON
+   ============================================================ */
+.demo-ribbon {
+  background: var(--red);
+  color: #fff;
+  font-size: .65rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  padding: .28rem .8rem;
+  border-radius: 50px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* ============================================================
+   DEVELOPER SECTION
+   ============================================================ */
+.developer-section {
+  padding: 6rem 0;
+  background: linear-gradient(135deg, #0d0d0d 0%, #1a1208 50%, #160808 100%);
+  color: rgba(255,255,255,.85);
+}
+
+.developer-section .section-title {
+  color: #fff;
+}
+
+.developer-section .section-title::after {
+  background: var(--gold);
+}
+
+.developer-section .section-sub {
+  color: rgba(255,255,255,.6);
+}
+
+.dev-card {
+  max-width: 480px;
+  margin: 0 auto;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: var(--radius);
+  padding: 2.5rem;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0,0,0,.4);
+}
+
+.dev-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 1.5rem;
+}
+
+.dev-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: .9rem;
+}
+
+.dev-links li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+  font-size: .95rem;
+}
+
+.dev-links a {
+  color: rgba(255,255,255,.7);
+  transition: color var(--transition);
+}
+
+.dev-links a:hover {
+  color: var(--gold);
+}
+
+.brand-icon {
+  width: 20px;
+  height: 20px;
+  color: rgba(255,255,255,.7);
+  flex-shrink: 0;
+}
