@@ -1,0 +1,11 @@
+# Standard nivå 1 (G2): hemligheter, byggfiler och databaser
+.env
+.env.*
+!.env.example
+!.env.local.example
+bin/
+obj/
+node_modules/
+*.db
+*.sqlite
+*.sqlite3
